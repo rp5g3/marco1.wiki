@@ -8,6 +8,10 @@ Tomcat
 
 O software Apache Tomcat é desenvolvido em um ambiente aberto e participativo.  Ele mantém vários aplicativos da web de missão crítica em larga escala em uma ampla gama de setores e organizações. O TomCat atua como um servidor da Web e um contêiner de Servlet. Ele não fornece o conjunto completo de recursos do Java EE.
 
+![tomcat](https://user-images.githubusercontent.com/75139287/171270086-8c70330e-83c1-4e33-82f1-32a6860ca3ea.png)
+
+
+
 # Camadas da aplicação
 ## Camada 1 (Interface)
 
@@ -39,6 +43,7 @@ A arquitetura ou plataforma Java tem, basicamente, dois componentes: a máquina 
 
 <img width="247" alt="Captura de Tela 2022-05-31 às 16 22 32" src="https://user-images.githubusercontent.com/75139287/171268324-fda5c665-0715-44e2-b607-e17bdd5fc581.png">
 
+<img width="277" alt="Captura de Tela 2022-05-31 às 16 26 38" src="https://user-images.githubusercontent.com/75139287/171269067-2070ffaf-5357-47fd-8ed1-28209f67cac4.png">
 
 ### Tecnologia 2
 Descrição breve da tecnologia 2
